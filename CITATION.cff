@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this software version and the associated manuscript, which is in preparation."
+type: software
+title: "LUC-DINO for Gradient-Free Few-Shot Phi-OTDR Event Recognition"
+version: 1.0.0
+date-released: 2026-12-02
+repository-code: "https://github.com/gaoqiqi88888/luc-dino-phi-otdr"
+license: MIT
+authors:
+  - family-names: Gao
+    given-names: Qiqi
+  - family-names: Qian
+    given-names: Xinlei
+  - family-names: Wang
+    given-names: Rong
+  - family-names: Xiao
+    given-names: Ying

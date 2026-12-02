@@ -1,0 +1,5 @@
+{
+  "traces": "../data/traces.npy",
+  "labels": "../data/labels.npy",
+  "split": "../data/split.npz"
+}

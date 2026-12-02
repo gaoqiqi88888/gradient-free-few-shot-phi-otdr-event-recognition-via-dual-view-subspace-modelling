@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "luc-dino-phi-otdr"
+version = "1.0.0"
+description = "Gradient-free few-shot Phi-OTDR classification with LUC-DINO and dual-view PCA"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["numpy>=2.0", "torch>=2.5", "torchvision>=0.20", "timm==1.0.31", "safetensors>=0.4", "scikit-learn>=1.5", "pandas>=2.2", "scipy>=1.14"]
+
+[project.optional-dependencies]
+minirocket = ["numba>=0.61"]
+
+[project.scripts]
+luc-dino = "luc_dino.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

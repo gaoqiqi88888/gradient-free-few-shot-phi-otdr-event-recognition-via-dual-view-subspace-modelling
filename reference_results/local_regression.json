@@ -1,0 +1,26 @@
+{
+  "status": "pass",
+  "support_protocol_combinations": 100,
+  "feature_records_per_view": 24,
+  "feature_max_abs_errors": {
+    "log_stft": 0.0,
+    "reshape64": 0.0
+  },
+  "scoring_draw": 0,
+  "scoring_queries_per_K": 96,
+  "score_max_abs_errors": {
+    "1": 5.960464477539063e-08,
+    "4": 5.960464477539063e-08,
+    "16": 5.960464477539063e-08
+  },
+  "prediction_agreements": {
+    "1": 96,
+    "4": 96,
+    "16": 96
+  },
+  "weights_unchanged": true,
+  "neural_updates": 0,
+  "device": "NVIDIA GeForce RTX 4090",
+  "torch": "2.12.1+cu132",
+  "scope": "Bounded local regression against original caches and scores, not a rerun of all twenty draws."
+}
