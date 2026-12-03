@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "Please cite this software version and the associated manuscript, which is in preparation."
 type: software
-title: "LUC-DINO for Gradient-Free Few-Shot Phi-OTDR Event Recognition"
-version: 1.0.0
-date-released: 2026-12-02
-repository-code: "https://github.com/gaoqiqi88888/luc-dino-phi-otdr"
+title: "Gradient-Free Few-Shot Φ-OTDR Event Recognition via Dual-View Subspace Modelling"
+version: 1.1.0
+date-released: 2026-12-03
+repository-code: "https://github.com/gaoqiqi88888/gradient-free-few-shot-phi-otdr-event-recognition-via-dual-view-subspace-modelling"
 license: MIT
 authors:
   - family-names: Gao

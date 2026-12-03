@@ -1,0 +1,430 @@
+{
+  "scope": "research source snapshot; no input data or generated artifacts",
+  "files": [
+    {
+      "file": "research_archive/paper/cpu_resources_20261203/benchmark.py",
+      "source_relative_to_local_paper": "cpu_resources_20261203/benchmark.py",
+      "sha256": "667b3333548bef6f3ecd7acade68681dea39f15ff530170091586b1ec4af5280"
+    },
+    {
+      "file": "research_archive/paper/cpu_resources_20261203/summarize.py",
+      "source_relative_to_local_paper": "cpu_resources_20261203/summarize.py",
+      "sha256": "fd6c649d3b49c047c6cbb17080bb0b56e0ee2605a745dc7af52708a237bc1eda"
+    },
+    {
+      "file": "research_archive/paper/dino_internal_probe_20261201/run_probe.py",
+      "source_relative_to_local_paper": "dino_internal_probe_20261201/run_probe.py",
+      "sha256": "df9e4dfcef5813fc11985db1d86b9d5a6e319b0c4be8f19213b8c9e4cb2fb924"
+    },
+    {
+      "file": "research_archive/paper/dinov2_dinov3_tr20_20261201_1753/audit_precision.py",
+      "source_relative_to_local_paper": "dinov2_dinov3_tr20_20261201_1753/audit_precision.py",
+      "sha256": "13e9d398ebbe93135fbae99106939c218c46763759a4a281f90e3e3215733453"
+    },
+    {
+      "file": "research_archive/paper/dinov2_dinov3_tr20_20261201_1753/run_comparison.py",
+      "source_relative_to_local_paper": "dinov2_dinov3_tr20_20261201_1753/run_comparison.py",
+      "sha256": "420223fc26d759154ef8b9b295372d6d66d29b5d8e9a799d77e8a8886ccf6304"
+    },
+    {
+      "file": "research_archive/paper/dinov2_dinov3_tr20_20261201_1753/verify_and_report.py",
+      "source_relative_to_local_paper": "dinov2_dinov3_tr20_20261201_1753/verify_and_report.py",
+      "sha256": "acf9f9b6b2087f9a8fa3e849795f5778fc86125487b1201a09ea02a792cbc6bc"
+    },
+    {
+      "file": "research_archive/paper/dinov2_parameterfree_20261130_1405/run_pilot.py",
+      "source_relative_to_local_paper": "dinov2_parameterfree_20261130_1405/run_pilot.py",
+      "sha256": "35c486dfbbb005ae1b448a4890e16e60f2a645d8738a639f9bec3f005a45c9b6"
+    },
+    {
+      "file": "research_archive/paper/dinov2_trainingfree_routes_20261130_1435/run_routes.py",
+      "source_relative_to_local_paper": "dinov2_trainingfree_routes_20261130_1435/run_routes.py",
+      "sha256": "178e20804e16ae4167779e3f3be67caab61348a05b9277e8d8c6953cdf32b14d"
+    },
+    {
+      "file": "research_archive/paper/dinov3_frozen_routes_20261201/audit_internal.py",
+      "source_relative_to_local_paper": "dinov3_frozen_routes_20261201/audit_internal.py",
+      "sha256": "538d164b3179e2cce6aaad88067f51b0d5430929dbee80e29ec9e0eadde04744"
+    },
+    {
+      "file": "research_archive/paper/dinov3_frozen_routes_20261201/run_controls.py",
+      "source_relative_to_local_paper": "dinov3_frozen_routes_20261201/run_controls.py",
+      "sha256": "17268cee7984440dbbb7eb4aa472d01d1ce601cba22d62e21dfa426a8aa703d2"
+    },
+    {
+      "file": "research_archive/paper/dinov3_frozen_routes_20261201/run_routes.py",
+      "source_relative_to_local_paper": "dinov3_frozen_routes_20261201/run_routes.py",
+      "sha256": "6d073dc11ffe874202713d906920487282e6958c7aa4931174d44d4049884ce0"
+    },
+    {
+      "file": "research_archive/paper/dinov3_frozen_routes_20261201/verify_report.py",
+      "source_relative_to_local_paper": "dinov3_frozen_routes_20261201/verify_report.py",
+      "sha256": "5fac4a62dd4445d18a6db985bd709f9d2c428933b1f85982c503936f6a4df858"
+    },
+    {
+      "file": "research_archive/paper/dinov3_update_mechanism_20261201/audit_controls.py",
+      "source_relative_to_local_paper": "dinov3_update_mechanism_20261201/audit_controls.py",
+      "sha256": "66f4b9794e03439f65ce39ae78a6543ffe24c3a59febd5bf8b37d965893ba0d2"
+    },
+    {
+      "file": "research_archive/paper/dinov3_update_mechanism_20261201/read_progress_metrics.py",
+      "source_relative_to_local_paper": "dinov3_update_mechanism_20261201/read_progress_metrics.py",
+      "sha256": "987555adca36977f7a427d86f6fe064f17939fe900a9e41042d8907a35eaa099"
+    },
+    {
+      "file": "research_archive/paper/dinov3_update_mechanism_20261201/run_study.py",
+      "source_relative_to_local_paper": "dinov3_update_mechanism_20261201/run_study.py",
+      "sha256": "a9dc7fd21c095a5a043f069406224d4d5b6a3f285c67ea7bdaf1ec542b3a5d42"
+    },
+    {
+      "file": "research_archive/paper/dinov3_update_mechanism_20261201/verify_report.py",
+      "source_relative_to_local_paper": "dinov3_update_mechanism_20261201/verify_report.py",
+      "sha256": "abc0ddd854df1c0401d8a4bd2aac0a7718ee82d136cc793b0b9eaade37da1d53"
+    },
+    {
+      "file": "research_archive/paper/entmax20_20261201/run_twenty.py",
+      "source_relative_to_local_paper": "entmax20_20261201/run_twenty.py",
+      "sha256": "83ec6b0799b0ffa7e42c53f6b170b2f4c52c474f3d404e70c604be04979f1ce5"
+    },
+    {
+      "file": "research_archive/paper/flash_attention_setup_20261203/benchmark_linux.py",
+      "source_relative_to_local_paper": "flash_attention_setup_20261203/benchmark_linux.py",
+      "sha256": "a86644156ca30f9d9aa02fc10cf9c9b1add20f7aefd6e3441371ec63cee75f57"
+    },
+    {
+      "file": "research_archive/paper/flash_attention_setup_20261203/summarize_linux.py",
+      "source_relative_to_local_paper": "flash_attention_setup_20261203/summarize_linux.py",
+      "sha256": "745da1a766b08705e443b78dbf88a7e967958ffecea9df583c9cbc2158c973c6"
+    },
+    {
+      "file": "research_archive/paper/flash_attention_setup_20261203/verify_flash.py",
+      "source_relative_to_local_paper": "flash_attention_setup_20261203/verify_flash.py",
+      "sha256": "2317fb404660d7227adf3b70adc8120dbad3a639ca4ccda68654f8228a337b1a"
+    },
+    {
+      "file": "research_archive/paper/gf_dvs_fig5_fullaxis_20261203/build_figure.py",
+      "source_relative_to_local_paper": "gf_dvs_fig5_fullaxis_20261203/build_figure.py",
+      "sha256": "6d71ee150326b7e77239727209bb2b3edeced5e7e9e120cc7f4aa95b4a9fae8d"
+    },
+    {
+      "file": "research_archive/paper/gf_dvs_rename_20261203/plot_figure07.py",
+      "source_relative_to_local_paper": "gf_dvs_rename_20261203/plot_figure07.py",
+      "sha256": "d4102845f18542fd0cffea6e2178bcbf534e4632d0680456dd53f7fac925591a"
+    },
+    {
+      "file": "research_archive/paper/gpu_resolution_pilot_20261203/confirm_timing.py",
+      "source_relative_to_local_paper": "gpu_resolution_pilot_20261203/confirm_timing.py",
+      "sha256": "37912bf796c7198123f22749d1a5dcd22f91d7cfe50c33662d2cc0e12f61fbb6"
+    },
+    {
+      "file": "research_archive/paper/gpu_resolution_pilot_20261203/pilot.py",
+      "source_relative_to_local_paper": "gpu_resolution_pilot_20261203/pilot.py",
+      "sha256": "4c2bc4916b5cc85a54b896f7bf5ab2a46ff12e88d5f6c6d57c7c347b2af13c5c"
+    },
+    {
+      "file": "research_archive/paper/gpu_resolution_pilot_20261203/report.py",
+      "source_relative_to_local_paper": "gpu_resolution_pilot_20261203/report.py",
+      "sha256": "c5b2da2972a34a6fdd39c5ab7e31faa37855c3087d8fe4af52c9f901d6ebd719"
+    },
+    {
+      "file": "research_archive/paper/gpu_resolution_pilot_20261203/test_tensorrt.py",
+      "source_relative_to_local_paper": "gpu_resolution_pilot_20261203/test_tensorrt.py",
+      "sha256": "c7ae2984cf599624f7cb985c8c8dfcbbf001197fcc285580972f39f22e905ec8"
+    },
+    {
+      "file": "research_archive/paper/inference_speed_20261203/confirm.py",
+      "source_relative_to_local_paper": "inference_speed_20261203/confirm.py",
+      "sha256": "750f20767aa1b95cfaf192a1d99b4d6b3d48e34b442a532247dae18d9fb8c55b"
+    },
+    {
+      "file": "research_archive/paper/inference_speed_20261203/report.py",
+      "source_relative_to_local_paper": "inference_speed_20261203/report.py",
+      "sha256": "6e43490576def8e6ee681af6165afb8920bd37924e8fba2a0d95d945c8f1b175"
+    },
+    {
+      "file": "research_archive/paper/inference_speed_20261203/test_engines.py",
+      "source_relative_to_local_paper": "inference_speed_20261203/test_engines.py",
+      "sha256": "391c87567f3c5c5f3f43d274258136b3fccdf4b68da956689f73a50df0750f88"
+    },
+    {
+      "file": "research_archive/paper/inference_speed_20261203/test_speed.py",
+      "source_relative_to_local_paper": "inference_speed_20261203/test_speed.py",
+      "sha256": "5896c4116818a2479c7763d2bee9ab976142530f9af31d6cba84ae867d773d2f"
+    },
+    {
+      "file": "research_archive/paper/luc_core_focus_20261202_1235/analyse_factorial.py",
+      "source_relative_to_local_paper": "luc_core_focus_20261202_1235/analyse_factorial.py",
+      "sha256": "f43dd3ed940f817fd67c35a4f77bb232d60cf296d05225553d0fed0556c014fc"
+    },
+    {
+      "file": "research_archive/paper/luc_core_focus_20261202_1235/plot_ablation.py",
+      "source_relative_to_local_paper": "luc_core_focus_20261202_1235/plot_ablation.py",
+      "sha256": "f3d12e3ba4532c39271643348490ad2d62830aa41941a287624341bc554aa1e9"
+    },
+    {
+      "file": "research_archive/paper/luc_dino_reconstruction_20261201/align_visual_baselines.py",
+      "source_relative_to_local_paper": "luc_dino_reconstruction_20261201/align_visual_baselines.py",
+      "sha256": "1a09473d690606fff3db79129d2d32d120cc881ed7be9d6e208f95aae34d4898"
+    },
+    {
+      "file": "research_archive/paper/luc_dino_reconstruction_20261201/make_figures.py",
+      "source_relative_to_local_paper": "luc_dino_reconstruction_20261201/make_figures.py",
+      "sha256": "add8336dd722f5c3e0e550452d98d0a6f5b7d13d2d0567e6b3da1c8a82ac5137"
+    },
+    {
+      "file": "research_archive/paper/luc_dino_reconstruction_20261201/prepare_evidence.py",
+      "source_relative_to_local_paper": "luc_dino_reconstruction_20261201/prepare_evidence.py",
+      "sha256": "b8dead295c38761f799283226a3846638699add04223e1822d027b80473e89f5"
+    },
+    {
+      "file": "research_archive/paper/luc_normalized_figures_20261203/base_build_figures.py",
+      "source_relative_to_local_paper": "luc_normalized_figures_20261203/base_build_figures.py",
+      "sha256": "49a33df119ef77ab0def231d15751edc93cdb43671498f494b3a0dadb6fe136c"
+    },
+    {
+      "file": "research_archive/paper/luc_normalized_figures_20261203/build.py",
+      "source_relative_to_local_paper": "luc_normalized_figures_20261203/build.py",
+      "sha256": "eabf64bb4a07882d50226c3ebeb557182fcc8857f6b6f2e5694c279891ae9596"
+    },
+    {
+      "file": "research_archive/paper/luc_ppt_figures_20261202_0736/draw_figures.mjs",
+      "source_relative_to_local_paper": "luc_ppt_figures_20261202_0736/draw_figures.mjs",
+      "sha256": "c4db5c5864b83da0e2fb79b2b801790b446f92874bd66053f12feda0bd8f2f4b"
+    },
+    {
+      "file": "research_archive/paper/luc_results_restructure_20261202_1110/analyse_new.py",
+      "source_relative_to_local_paper": "luc_results_restructure_20261202_1110/analyse_new.py",
+      "sha256": "0949fd14384bc8ff58ef48005f090d6c846c58ff3b2495aaea2f6aa54a2678b2"
+    },
+    {
+      "file": "research_archive/paper/luc_results_restructure_20261202_1110/analyse_resources.py",
+      "source_relative_to_local_paper": "luc_results_restructure_20261202_1110/analyse_resources.py",
+      "sha256": "2abaa39599d57726cfcb10bc443675b54fdc2ecd59a8b451c17e0e38cddd13ac"
+    },
+    {
+      "file": "research_archive/paper/luc_results_restructure_20261202_1110/benchmark_resources.py",
+      "source_relative_to_local_paper": "luc_results_restructure_20261202_1110/benchmark_resources.py",
+      "sha256": "df249c69a40e1e25d1f721a0cadfab1db356a91a1338f9fd8ffc614accea9026"
+    },
+    {
+      "file": "research_archive/paper/luc_results_restructure_20261202_1110/plot_results.py",
+      "source_relative_to_local_paper": "luc_results_restructure_20261202_1110/plot_results.py",
+      "sha256": "e281cc43f8dc0aeddca1b8f33bac3422a50bf961f2357002257f8a7310a6132d"
+    },
+    {
+      "file": "research_archive/paper/luc_results_restructure_20261202_1110/run_strength.py",
+      "source_relative_to_local_paper": "luc_results_restructure_20261202_1110/run_strength.py",
+      "sha256": "0c93f617d2b0fcfb105f51a229bbad120b493e2ff1e274fd270138c6c238d0a8"
+    },
+    {
+      "file": "research_archive/paper/luc_results_restructure_20261202_1110/seal_provenance.py",
+      "source_relative_to_local_paper": "luc_results_restructure_20261202_1110/seal_provenance.py",
+      "sha256": "45290ea701fa96d3fbe6b51aaf2dbbf124a236e16028e697a031ee2f21d2f8b5"
+    },
+    {
+      "file": "research_archive/paper/luc_signal_views_20261202_1527/build_figures.py",
+      "source_relative_to_local_paper": "luc_signal_views_20261202_1527/build_figures.py",
+      "sha256": "f2d3ef723c7acdbe9ee8d6d60c36163e17946d0d626fba10a1073b00495dd697"
+    },
+    {
+      "file": "research_archive/paper/luc_six_local_20261202/build.py",
+      "source_relative_to_local_paper": "luc_six_local_20261202/build.py",
+      "sha256": "9e2c5e6a8161c7b55e71216dfee6394efa671eb6620dcb5f7f85e6d108076ce3"
+    },
+    {
+      "file": "research_archive/paper/luc_support_maps_20261202/analyse.py",
+      "source_relative_to_local_paper": "luc_support_maps_20261202/analyse.py",
+      "sha256": "cf4f8bf25043752239e1d9e835c21fc086f23fcdbb80995c3a6e0055a41c0979"
+    },
+    {
+      "file": "research_archive/paper/luc_support_maps_20261202/plot_maps.py",
+      "source_relative_to_local_paper": "luc_support_maps_20261202/plot_maps.py",
+      "sha256": "df075aef84619c5059eb2b28e20914aab15e4e4dcbfeb1cac25d1aa4ac32ef9a"
+    },
+    {
+      "file": "research_archive/paper/luc_support_maps_20261202/run_maps.py",
+      "source_relative_to_local_paper": "luc_support_maps_20261202/run_maps.py",
+      "sha256": "e05c8496cfe4751f7bbfd5d0075461453b8982916c6cb55a20f98d11a13c1982"
+    },
+    {
+      "file": "research_archive/paper/matched_resources_20261129_v2/benchmark.py",
+      "source_relative_to_local_paper": "matched_resources_20261129_v2/benchmark.py",
+      "sha256": "64e10b6b2fa00f3cb26d31d801260ad9c0f7ebf97d85dad48292af43aa2c896c"
+    },
+    {
+      "file": "research_archive/paper/otdr_fewshot_formal_20261115/benchmark_cost.py",
+      "source_relative_to_local_paper": "otdr_fewshot_formal_20261115/benchmark_cost.py",
+      "sha256": "13c9c7dbcedd09d30cb52313971785de74cd009e2fd7bdf2c2f0c0243e99ab6d"
+    },
+    {
+      "file": "research_archive/paper/otdr_fewshot_formal_20261115/extract_alexnet_features.py",
+      "source_relative_to_local_paper": "otdr_fewshot_formal_20261115/extract_alexnet_features.py",
+      "sha256": "1f3edaa2519152b28f3c7493411b5f69eb2efefa3073fc6421095533cde80c4b"
+    },
+    {
+      "file": "research_archive/paper/otdr_fewshot_formal_20261115/extract_frozen_features.py",
+      "source_relative_to_local_paper": "otdr_fewshot_formal_20261115/extract_frozen_features.py",
+      "sha256": "ac34d33893327136d2fd6b0358e82b9aa5fda92d54412c97e40e35824c5bae9f"
+    },
+    {
+      "file": "research_archive/paper/otdr_fewshot_formal_20261115/extract_resnet18_control.py",
+      "source_relative_to_local_paper": "otdr_fewshot_formal_20261115/extract_resnet18_control.py",
+      "sha256": "74bb1e11ff45bc27860c4480ebb0df1e4db7feb0c25b5a6ca9d63c8b2095add0"
+    },
+    {
+      "file": "research_archive/paper/otdr_fewshot_formal_20261115/extract_stress_features.py",
+      "source_relative_to_local_paper": "otdr_fewshot_formal_20261115/extract_stress_features.py",
+      "sha256": "998e942069c96029937623da75d1d0de105f5be2445fa90f462329476eb9f078"
+    },
+    {
+      "file": "research_archive/paper/otdr_fewshot_formal_20261115/run_domain_svm_baselines.py",
+      "source_relative_to_local_paper": "otdr_fewshot_formal_20261115/run_domain_svm_baselines.py",
+      "sha256": "b67c68da7b0068b93d448413c97c76f57a3c2091eec8826e493e59e839284657"
+    },
+    {
+      "file": "research_archive/paper/otdr_fewshot_formal_20261115/run_fewshot_1dcnn.py",
+      "source_relative_to_local_paper": "otdr_fewshot_formal_20261115/run_fewshot_1dcnn.py",
+      "sha256": "004a05106237c134a39a1d8a3eb9b189b8fcb746aef8cb3f5d3b9b876aa95a19"
+    },
+    {
+      "file": "research_archive/paper/otdr_fewshot_formal_20261115/run_full_1dcnn_reference.py",
+      "source_relative_to_local_paper": "otdr_fewshot_formal_20261115/run_full_1dcnn_reference.py",
+      "sha256": "e16c384b9a18adc23e5bf23516b7657b700751acd5d405c452ac9ca55bafdcd2"
+    },
+    {
+      "file": "research_archive/paper/otdr_fewshot_formal_20261115/run_noise_repeats.py",
+      "source_relative_to_local_paper": "otdr_fewshot_formal_20261115/run_noise_repeats.py",
+      "sha256": "a93c424cb38808f2d5e1ab02b082e027a5806772ab5bcb5bbd671096bdce19c2"
+    },
+    {
+      "file": "research_archive/paper/otdr_fewshot_screen_20261115/run_crossview_ablation.py",
+      "source_relative_to_local_paper": "otdr_fewshot_screen_20261115/run_crossview_ablation.py",
+      "sha256": "48af38a8a287404d8a44a2114ad3f2a781f02e347c8b8c244873546f6d2d8a39"
+    },
+    {
+      "file": "research_archive/paper/otdr_fewshot_screen_20261115/run_multiscale_ablation.py",
+      "source_relative_to_local_paper": "otdr_fewshot_screen_20261115/run_multiscale_ablation.py",
+      "sha256": "420b78baabe2e3506a45f16629cba24fb14349ef3d2e79e99140f445270e63fd"
+    },
+    {
+      "file": "research_archive/paper/otdr_fewshot_screen_20261115/run_screen.py",
+      "source_relative_to_local_paper": "otdr_fewshot_screen_20261115/run_screen.py",
+      "sha256": "2c93a3fb80152c4e7010e63a9ad99aecb500b1443b7633596788abbc8127b6dd"
+    },
+    {
+      "file": "research_archive/paper/otdr_time_attention_20261130_1513/run_attention.py",
+      "source_relative_to_local_paper": "otdr_time_attention_20261130_1513/run_attention.py",
+      "sha256": "5806203d320bdcfec6925d2b6f09806508f63e99fe04829b3bca6789ad027023"
+    },
+    {
+      "file": "research_archive/paper/photonics_crossview_scope_20261116/extract_missing_features.py",
+      "source_relative_to_local_paper": "photonics_crossview_scope_20261116/extract_missing_features.py",
+      "sha256": "1a5c956ffa1fee3b6d0904e8f6f0474e9df8660b3a08ca7aa4b5c47d6c227342"
+    },
+    {
+      "file": "research_archive/paper/photonics_crossview_scope_20261116/run_dino_linear_svm.py",
+      "source_relative_to_local_paper": "photonics_crossview_scope_20261116/run_dino_linear_svm.py",
+      "sha256": "61bf682a9fd2a3a9c7dd3856c9171d729f3eede771936a1ed2561634b637aa4a"
+    },
+    {
+      "file": "research_archive/paper/photonics_crossview_scope_20261116/run_dinov3_backbone_ablation.py",
+      "source_relative_to_local_paper": "photonics_crossview_scope_20261116/run_dinov3_backbone_ablation.py",
+      "sha256": "059bc08e22ff9fd4e2dbafe790fe5f8f2e19dee3176da6e6d6ae9263483e93f2"
+    },
+    {
+      "file": "research_archive/paper/photonics_crossview_scope_20261116/run_dinov3_native256_ablation.py",
+      "source_relative_to_local_paper": "photonics_crossview_scope_20261116/run_dinov3_native256_ablation.py",
+      "sha256": "436121b5d853a245f263ade74951d2c3ba21c267dd42eab7dfdfedba647df0d6"
+    },
+    {
+      "file": "research_archive/paper/photonics_crossview_scope_20261116/run_extended_scope.py",
+      "source_relative_to_local_paper": "photonics_crossview_scope_20261116/run_extended_scope.py",
+      "sha256": "5c931dc06c254c27a697f1ed2eaf2f63f6e0b21c0f4b609e3b783a424b86519a"
+    },
+    {
+      "file": "research_archive/paper/photonics_crossview_scope_20261116/run_k16_k32_k64_quick_comparison.py",
+      "source_relative_to_local_paper": "photonics_crossview_scope_20261116/run_k16_k32_k64_quick_comparison.py",
+      "sha256": "522c9cbe23929a70f2d9205f9610ebddaded8a08e3c5e0a5d39fffc210c297fd"
+    },
+    {
+      "file": "research_archive/paper/photonics_crossview_scope_20261116/run_k16_supervised_baselines.py",
+      "source_relative_to_local_paper": "photonics_crossview_scope_20261116/run_k16_supervised_baselines.py",
+      "sha256": "351f400683acb46766f3ab83bd38d7033297f6e86b6af983a44447e35eb38246"
+    },
+    {
+      "file": "research_archive/paper/photonics_crossview_scope_20261116/run_k32_quick_screen.py",
+      "source_relative_to_local_paper": "photonics_crossview_scope_20261116/run_k32_quick_screen.py",
+      "sha256": "531a1f29598bfdae18e5558955e11f0ec02587e6b184fdc906541fcfee090eb6"
+    },
+    {
+      "file": "research_archive/paper/photonics_crossview_scope_20261116/run_noise5.py",
+      "source_relative_to_local_paper": "photonics_crossview_scope_20261116/run_noise5.py",
+      "sha256": "2c9ea6ac044f7a9cc8f3bf9705b739f2671c1dd2af97a9361b29c8d7bcb65c38"
+    },
+    {
+      "file": "research_archive/paper/photonics_crossview_scope_20261116/run_noise_deterministic.py",
+      "source_relative_to_local_paper": "photonics_crossview_scope_20261116/run_noise_deterministic.py",
+      "sha256": "e22098e344f3b4d2efcb996acf2c91c0c1e98adf4ee10ca7691ef517772426b2"
+    },
+    {
+      "file": "research_archive/paper/photonics_crossview_scope_20261116/run_otdr_shift_k1_confirmation.py",
+      "source_relative_to_local_paper": "photonics_crossview_scope_20261116/run_otdr_shift_k1_confirmation.py",
+      "sha256": "5c062b86a38e5b753078feab2de4fddcd6afd26fa989b81946f59286a300ce63"
+    },
+    {
+      "file": "research_archive/paper/photonics_crossview_scope_20261116/run_otdr_support_stability_quick_screen.py",
+      "source_relative_to_local_paper": "photonics_crossview_scope_20261116/run_otdr_support_stability_quick_screen.py",
+      "sha256": "af33f536d059606bcda1dcbd223e01f8d5776c971b515b9c45a5cc78e085111c"
+    },
+    {
+      "file": "research_archive/paper/photonics_crossview_scope_20261116/run_resolution_quick_screen.py",
+      "source_relative_to_local_paper": "photonics_crossview_scope_20261116/run_resolution_quick_screen.py",
+      "sha256": "70cd1e7a1c3c85a79361a3d83a098e9c54684e16b04fd38c6f623c6deb907a92"
+    },
+    {
+      "file": "research_archive/paper/photonics_crossview_scope_20261116/run_scope_sensitivity.py",
+      "source_relative_to_local_paper": "photonics_crossview_scope_20261116/run_scope_sensitivity.py",
+      "sha256": "da7e91d8b72d357d73ea12bc157a4743ab50dcb8bb197d94ad9c9da2227a3a28"
+    },
+    {
+      "file": "research_archive/paper/photonics_crossview_scope_20261116/run_support_augmentation_quick_screen.py",
+      "source_relative_to_local_paper": "photonics_crossview_scope_20261116/run_support_augmentation_quick_screen.py",
+      "sha256": "c693f306ee41f16d6ae0717a61aa55369ecc4b045de698457a752b396ba13947"
+    },
+    {
+      "file": "research_archive/paper/photonics_crossview_scope_20261116/run_training_free_fusion_screen.py",
+      "source_relative_to_local_paper": "photonics_crossview_scope_20261116/run_training_free_fusion_screen.py",
+      "sha256": "cefb5c3915707c90ab38e42d3c17f56dde501f2bb5ffb3883acbc4d8a96f269c"
+    },
+    {
+      "file": "research_archive/paper/photonics_revision_20261125/run_completion.py",
+      "source_relative_to_local_paper": "photonics_revision_20261125/run_completion.py",
+      "sha256": "8b140aa39c813ea4a7261a43013c9a33169db6e37a39acec07fac68ec0ee6046"
+    },
+    {
+      "file": "research_archive/paper/reshape_grid20_20261130/run_compare.py",
+      "source_relative_to_local_paper": "reshape_grid20_20261130/run_compare.py",
+      "sha256": "a2aea46208b4bb88cec56db054041ab0bded79447512de9736f8f95874e53227"
+    },
+    {
+      "file": "research_archive/paper/reshape_grid50_20261201/run_extension.py",
+      "source_relative_to_local_paper": "reshape_grid50_20261201/run_extension.py",
+      "sha256": "afcf08306c5ed2769f99da7cfb63a57e75812f51920d7d26127154bbe6452bfc"
+    },
+    {
+      "file": "research_archive/paper/scope_mechanism_20261127_1836/compute_components.py",
+      "source_relative_to_local_paper": "scope_mechanism_20261127_1836/compute_components.py",
+      "sha256": "be347872e1390b36e1da4bb2662f9d537ef0938bef4b840e1ddc81866bcff103"
+    },
+    {
+      "file": "research_archive/paper/scoring_routes_20261201/run_pilot.py",
+      "source_relative_to_local_paper": "scoring_routes_20261201/run_pilot.py",
+      "sha256": "9d414c42ef6efdd93afcf164f2d1a6c936ae531abcb78f78723a8c1e95d34004"
+    },
+    {
+      "file": "research_archive/paper/tr_dino_revision_20261130_1835/run_formal.py",
+      "source_relative_to_local_paper": "tr_dino_revision_20261130_1835/run_formal.py",
+      "sha256": "539664d73710572743b8d8cbe45f028342be91382a489bf204c79834e80be48c"
+    }
+  ]
+}

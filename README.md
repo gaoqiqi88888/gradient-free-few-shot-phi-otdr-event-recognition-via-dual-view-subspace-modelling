@@ -1,8 +1,8 @@
-# LUC-DINO for few-shot Φ-OTDR recognition
+# Gradient-Free Few-Shot Φ-OTDR Event Recognition via Dual-View Subspace Modelling
 
-Core code for **Gradient-Free Few-Shot Φ-OTDR Event Recognition via Late-Block Update Correction and Dual-View Subspace Modelling**. The manuscript is in preparation. This is the current DINOv3/LUC implementation, separate from the earlier DINOv2 project.
+Code for **Gradient-Free Few-Shot Φ-OTDR Event Recognition via Dual-View Subspace Modelling**. The manuscript is in preparation. The complete method is **GF-DVS** (Gradient-Free Dual-View Subspace Modelling); **LUC-DINO** names its corrected DINOv3 encoder. This is the current implementation, separate from the earlier DINOv2 project.
 
-LUC-DINO classifies a 4096-point vibration trace from a few labelled examples of each known class. It forms log-STFT and reshape images, applies a shared pretrained DINOv3-S/16 encoder with deterministic correction in blocks 9–12, and fits class-specific PCA subspaces. Query decisions use `(2 * STFT_distance + reshape_distance) / 3`. Neural weights remain unchanged; statistical support fitting still occurs.
+GF-DVS classifies a 4096-point vibration trace from a few labelled examples of each known class. It forms log-STFT and reshape images, applies a shared pretrained DINOv3-S/16 encoder with deterministic correction in blocks 9–12, and fits class-specific PCA subspaces. Query decisions use `(2 * STFT_distance + reshape_distance) / 3`. Neural weights remain unchanged; statistical support fitting still occurs.
 
 **The six-class dataset is private and is not included.** This repository contains code and aggregate reference metrics only. It contains no raw signals, labels, split-index arrays, support identities, token caches, fitted support states, per-query predictions, pretrained weights, manuscript files or signal-derived figures. You can run the synthetic tests without data or weights and use the pipeline with your own compatible six-class traces.
 
@@ -16,7 +16,7 @@ python -m unittest discover -s tests -v
 luc-dino --help
 ```
 
-The original numerical environment used PyTorch 2.12.1+cu132, timm 1.0.31 and an RTX 4090. CPU operation is supported for functional checks, but CPU timing and numerical equivalence to GPU experiments are not established. Dependency lower bounds are installation requirements, not a claim that every version combination was tested.
+The original numerical environment used PyTorch 2.12.1+cu132, timm 1.0.31 and an RTX 4090. Subsequent CPU and deployment pilots are preserved in `research_archive`; they do not establish equivalence across all hardware or a universal speedup. Dependency lower bounds are installation requirements, not a claim that every version combination was tested. The `gf-dvs` entry point and legacy `luc-dino` entry point invoke the same implementation.
 
 ## Obtain pretrained weights separately
 
@@ -91,7 +91,13 @@ git -C ../minirocket checkout 0b1c245d9c9dbc50886f28bc7b32d5d45b5663d6
 python tools/run_minirocket.py --config local/data.json --official-code ../minirocket/code/minirocket.py --output outputs/minirocket
 ```
 
-`extract --gamma VALUE --blocks 9 10 11 12` also supports the documented placement/depth/strength interventions. The default four-layer readout remains fixed. Archive separate caches for each setting and use validation for selection. This core release does not package every historical exploratory mechanism, resource benchmark or manuscript plotting script.
+`extract --gamma VALUE --blocks 9 10 11 12` also supports the documented placement/depth/strength interventions. The default four-layer readout remains fixed. Archive separate caches for each setting and use validation for selection.
+
+## Expert-shared version and research sources
+
+Tag `expert-shared-20261203` links the code to the author's locally archived expert-shared manuscript version, including the complete 0–4096 waveform axes in Figure 5. Manuscript documents and signal-derived figures remain local. This label records the version shared with the expert; it does not imply peer-review acceptance.
+
+The portable core, five baseline entry points, configuration templates and synthetic tests are accompanied by [research source snapshots](research_archive/README.md): encoder controls, supporting experimental runners, CPU/GPU resource pilots, CUDA Graph/OpenVINO/attention-backend probes, and figure-generation code. Historical scripts retain their original local dependencies and may access private files at import time. Use the portable core above for a new dataset; read the archive instructions before running historical scripts.
 
 ## Results and scope
 

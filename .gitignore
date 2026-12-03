@@ -35,3 +35,16 @@ __pycache__/
 *.egg-info/
 build/
 dist/
+
+# Historical runners create private artifacts beside their source files.
+research_archive/**
+!research_archive/**/
+!research_archive/**/*.py
+!research_archive/**/*.mjs
+!research_archive/**/*.js
+!research_archive/**/*.md
+!research_archive/SOURCE_MANIFEST.json
+*.onnx
+*.engine
+*.bin
+*.bundle
