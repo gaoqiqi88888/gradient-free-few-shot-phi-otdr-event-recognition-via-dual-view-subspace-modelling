@@ -1,0 +1,112 @@
+{
+  "status": "PASS",
+  "repository": "https://github.com/gaoqiqi88888/gradient-free-few-shot-phi-otdr-event-recognition-via-dual-view-subspace-modelling",
+  "commit": "c56d4f0e55893ddfc72851634b8125132db5131d",
+  "tag": "expert-shared-20261203",
+  "tests": {
+    "unit_tests": 7,
+    "data_load": "PASS",
+    "weights_sha256": "PASS",
+    "support_protocol_matches": 100,
+    "fit_predict": {
+      "status": "PASS",
+      "records": 24,
+      "accuracy_on_selected_queries": 95.83333333333334,
+      "scores_shape": [
+        24,
+        6
+      ]
+    }
+  },
+  "cache_records": 11817,
+  "encoder": {
+    "gamma": 0.25,
+    "blocks": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "image_size": 192,
+    "weights_sha256": "2a1ec16ae28ffa07bc0ead0241ee7df9fc26451fe6f9f839b7b3afa0a906b040"
+  },
+  "data_sha256": {
+    "traces": "7db5c5e210f296e9554ed0bcd55c4dbb1416d94d1c0af12943ec034e4a55ec1e",
+    "labels": "735972ca66bb3d401e148d6286945349d94c79b914d4d366601260286420464d",
+    "split": "9e7a9a83ca65ffaec34f272b6ce0d035aeb159f73b19e5fa6c395373efda2f97"
+  },
+  "evaluations": 120,
+  "summary_consistency": "PASS",
+  "key_results": [
+    {
+      "split": "test",
+      "K": 16,
+      "metric": "accuracy_mean",
+      "reference": 95.7969279872332,
+      "reproduced": 95.7969279872332,
+      "delta": 0.0
+    },
+    {
+      "split": "test",
+      "K": 16,
+      "metric": "f1_mean",
+      "reference": 94.34906173348276,
+      "reproduced": 94.3499969778442,
+      "delta": 0.0009352443614432
+    },
+    {
+      "split": "test",
+      "K": 16,
+      "metric": "f1_sd",
+      "reference": 0.9564254785190214,
+      "reproduced": 0.9585982416745752,
+      "delta": 0.0021727631555538
+    },
+    {
+      "split": "test",
+      "K": 16,
+      "metric": "ba_mean",
+      "reference": 94.87942022041788,
+      "reproduced": 94.8833977162542,
+      "delta": 0.0039774958363096
+    }
+  ],
+  "deltas_percentage_points": {
+    "accuracy_mean": {
+      "mean_abs": 0.0043220958840327,
+      "max_abs": 0.0109714741671496
+    },
+    "accuracy_sd": {
+      "mean_abs": 0.003743104566149066,
+      "max_abs": 0.0070448958983604
+    },
+    "f1_mean": {
+      "mean_abs": 0.0078781217041926,
+      "max_abs": 0.0203904672792987
+    },
+    "f1_sd": {
+      "mean_abs": 0.010512550435824134,
+      "max_abs": 0.0137792937906415
+    },
+    "ba_mean": {
+      "mean_abs": 0.008736053327233083,
+      "max_abs": 0.0220559737678627
+    },
+    "ba_sd": {
+      "mean_abs": 0.007895542925749283,
+      "max_abs": 0.0134934385643736
+    }
+  },
+  "environment": {
+    "python": "3.13.14",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "timm": "1.0.31",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1"
+    },
+    "cuda": "12.8"
+  },
+  "neural_gradient_updates": 0,
+  "scope": "GF-DVS closed-set core; baselines and ablations not rerun"
+}

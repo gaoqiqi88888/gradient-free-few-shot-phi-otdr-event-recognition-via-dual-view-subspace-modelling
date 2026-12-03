@@ -1,0 +1,33 @@
+{
+  "encoder": {
+    "gamma": 0.25,
+    "blocks": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "image_size": 192,
+    "weights_sha256": "2a1ec16ae28ffa07bc0ead0241ee7df9fc26451fe6f9f839b7b3afa0a906b040"
+  },
+  "data_sha256": {
+    "traces": "7db5c5e210f296e9554ed0bcd55c4dbb1416d94d1c0af12943ec034e4a55ec1e",
+    "labels": "735972ca66bb3d401e148d6286945349d94c79b914d4d366601260286420464d",
+    "split": "9e7a9a83ca65ffaec34f272b6ce0d035aeb159f73b19e5fa6c395373efda2f97"
+  },
+  "files_sha256": {
+    "indices.npy": "a2f17b5f688950fc3e830c8cbd449e5cb7206e408d2a7bb6a9945dd2579cd431",
+    "log_stft.npy": "9045e0e6d2dec9c3c5f1e77f5f4831535c1e47b590b162b19c5d680ea273f9c3",
+    "reshape64.npy": "5d31f0ae8540e842a8f751951ec5dfd5300f69b9e56d047c96ec46114af0a89b"
+  },
+  "environment": {
+    "python": "3.13.14",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "timm": "1.0.31",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1"
+    },
+    "cuda": "12.8"
+  }
+}

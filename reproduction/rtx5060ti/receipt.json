@@ -1,0 +1,27 @@
+{
+  "encoder": {
+    "gamma": 0.25,
+    "blocks": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "image_size": 192,
+    "weights_sha256": "2a1ec16ae28ffa07bc0ead0241ee7df9fc26451fe6f9f839b7b3afa0a906b040"
+  },
+  "rule": "proposed",
+  "environment": {
+    "python": "3.13.14",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "timm": "1.0.31",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1"
+    },
+    "cuda": "12.8"
+  },
+  "neural_gradient_updates": 0,
+  "evaluations": 120,
+  "uncertainty": "sample SD across support draws on fixed queries"
+}
